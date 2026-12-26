@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
 
@@ -264,6 +266,10 @@ test("the committed Hangul subset covers every committed registry headline glyph
   const missing = Array.from(new Set(registryText.match(/[\uac00-\ud7a3]/gu) ?? []))
     .filter((glyph) => !manifest.has(glyph));
   assert.deepEqual(missing, []);
+});
+
+test("importing the renderer reads no file, so the wiki page works where the fonts are not deployed", () => {
+  execFileSync(process.execPath, ["-e", `require(${JSON.stringify(join(__dirname, "../lib/og-image-renderer.js"))})`], { cwd: tmpdir(), stdio: "pipe" });
 });
 
 test("metadata relies on file-based image routes and keeps summary_large_image", () => {
