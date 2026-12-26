@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-27",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "tokyo-metro-ic-1-6km",
@@ -24,13 +24,13 @@
       "claim_value": "178 yen (adult)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Tokyo Metro — Regular Tickets (Fares)",
           "url": "https://www.tokyometro.jp/lang_en/ticket/types/regular/index.html",
-          "observed_at": "2026-06-27",
+          "observed_at": "2026-12-26",
           "note": "Official Tokyo Metro fare table: 1km-6km adult IC card fare 178 yen (paper ticket 180 yen). Includes 10 yen railway station barrier-free fee. Cross-checked against official PASMO fare page and official PDF information_20250401.pdf (effective 2025-04-01).",
           "source_authority": "official"
         }
@@ -38,8 +38,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from tokyometro.jp official fare pages (EN + JP) and official PDF. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Tokyo Metro — Regular Tickets (Fares) on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "JP",
       "country": "JP",
@@ -56,13 +56,13 @@
       "claim_value": "209 yen (adult)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Tokyo Metro — Regular Tickets (Fares)",
           "url": "https://www.tokyometro.jp/lang_en/ticket/types/regular/index.html",
-          "observed_at": "2026-06-27",
+          "observed_at": "2026-12-26",
           "note": "Official Tokyo Metro fare table: 7km-11km adult IC card fare 209 yen (paper ticket 210 yen). Includes 10 yen railway station barrier-free fee. Cross-checked against official PASMO fare page and official PDF information_20250401.pdf (effective 2025-04-01).",
           "source_authority": "official"
         }
@@ -70,8 +70,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from tokyometro.jp official fare pages (EN + JP) and official PDF. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Tokyo Metro — Regular Tickets (Fares) on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "JP",
       "country": "JP",

@@ -143,9 +143,9 @@ export default function ApiDocsPage() {
         </p>
       </header>
 
-      {/* API Tiers & Pricing */}
+      {/* Rate limits */}
       <section className="registry-panel" aria-labelledby="pricing" id="pricing">
-        <h2 id="rate-limits">API Tiers & Rate Limits</h2>
+        <h2 id="rate-limits">Rate Limits</h2>
         <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem" }}>
           <thead>
             <tr style={{ borderBottom: "2px solid var(--line)", textAlign: "left" }}>
@@ -164,31 +164,12 @@ export default function ApiDocsPage() {
               <td style={{ padding: "8px 12px" }}>$0</td>
               <td style={{ padding: "8px 12px" }}><code>X-API-Key: forai_free_...</code></td>
             </tr>
-            <tr style={{ borderBottom: "1px solid var(--line)" }}>
-              <td style={{ padding: "8px 12px", fontWeight: 600 }}>Pro</td>
-              <td style={{ padding: "8px 12px" }}>300 req / min</td>
-              <td style={{ padding: "8px 12px" }}>50,000 / day</td>
-              <td style={{ padding: "8px 12px" }}>$49/mo</td>
-              <td style={{ padding: "8px 12px" }}><code>X-API-Key: forai_pro_...</code></td>
-            </tr>
-            <tr>
-              <td style={{ padding: "8px 12px", fontWeight: 600 }}>Enterprise</td>
-              <td style={{ padding: "8px 12px" }}>1,000 req / min</td>
-              <td style={{ padding: "8px 12px" }}>500,000 / day</td>
-              <td style={{ padding: "8px 12px" }}>Custom</td>
-              <td style={{ padding: "8px 12px" }}><code>X-API-Key: forai_ent_...</code></td>
-            </tr>
           </tbody>
         </table>
         <p style={{ fontSize: "0.85rem", color: "var(--muted)", marginTop: 12 }}>
           Rate limit headers: <code>X-RateLimit-Limit</code>, <code>X-RateLimit-Remaining</code>, <code>X-RateLimit-Reset</code>, <code>X-API-Tier</code>.
           On 429, check <code>Retry-After</code> (seconds).
         </p>
-        <div style={{ marginTop: 16, padding: "12px 16px", background: "var(--soft)", borderRadius: 6, fontSize: "0.85rem" }}>
-          <strong>Pro features:</strong> Priority business correction intake, reputation alerts, webhook callbacks, bulk export, advanced search filters, priority support.
-          <br />
-          <strong>Enterprise features:</strong> All Pro features + custom SLA, data licensing, private namespaces, dedicated account manager, SSO.
-        </div>
       </section>
 
       <section className="registry-panel" aria-labelledby="business-dashboard-metrics" id="business-dashboard-metrics">
@@ -566,7 +547,7 @@ if (data.citation_guidance.can_cite) {
               POST /api/business/corrections
             </p>
             <p style={{ margin: "8px 0 0", fontSize: "0.85rem", color: "var(--muted)" }}>
-              Submit a fact correction for your entity. Priority/urgent requires Pro+ tier.
+              Submit a fact correction for your entity.
             </p>
           </div>
           <div style={{ borderLeft: "3px solid var(--accent)", paddingLeft: 16 }}>
@@ -590,28 +571,10 @@ if (data.citation_guidance.can_cite) {
               POST /api/keys
             </p>
             <p style={{ margin: "8px 0 0", fontSize: "0.85rem", color: "var(--muted)" }}>
-              Create an API key (admin). Keys are prefixed by tier: <code>forai_free_</code>, <code>forai_pro_</code>, <code>forai_ent_</code>.
+              Create an API key (admin).
             </p>
           </div>
         </div>
-      </section>
-
-      {/* Pro & Enterprise */}
-      <section
-        className="registry-panel"
-        aria-labelledby="pro"
-        style={{ borderLeft: "3px solid var(--accent)" }}
-      >
-        <h2 id="pro">Pro & Enterprise</h2>
-        <p style={{ fontSize: "0.9rem", lineHeight: 1.7 }}>
-          Need higher rate limits, priority business corrections, or reputation monitoring?
-          Contact <strong>wooyeanho@gmail.com</strong> for Pro and Enterprise plans.
-        </p>
-        <ul style={{ fontSize: "0.9rem", color: "var(--muted)", lineHeight: 2 }}>
-          <li><strong>Pro ($49/mo):</strong> 300 rpm, priority corrections, webhooks, bulk export</li>
-          <li><strong>Enterprise (custom):</strong> 1000 rpm, data licensing, SLA, private namespaces, SSO</li>
-          <li>All tiers include verified business profile and reputation alerts</li>
-        </ul>
       </section>
 
       {/* SDK Examples */}

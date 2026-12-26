@@ -3,9 +3,9 @@
   "slug": "seoul-city-bus-fare",
   "canonical_slug": "seoul-city-bus-fare",
   "type": "transport.bus",
-  "name": "서울 시내버스 기본요금 (2025년)",
+  "name": "서울 시내버스 기본요금",
   "localized_title": {
-    "ko": "서울 시내버스 기본요금 (2025년)"
+    "ko": "서울 시내버스 기본요금"
   },
   "lang": "ko",
   "country": "KR",
@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-27",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "seoul-bus-fare-trunk-branch-adult-card",
@@ -24,13 +24,13 @@
       "claim_value": "1,500원",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울특별시 교통 요금 안내",
           "url": "https://news.seoul.go.kr/traffic/traffic_price",
-          "observed_at": "2026-06-27",
+          "observed_at": "2026-12-26",
           "note": "서울특별시 교통정책과 공식 교통요금 안내 페이지에 명시된 시내버스 교통카드 기본요금 (시내버스 1,500원 - 마을버스 1,200원 환승 차액 예시로 확인). 공공누리 제4유형.",
           "source_authority": "official"
         }
@@ -38,8 +38,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "서울특별시 공식 교통요금 안내 페이지(news.seoul.go.kr)에서 직접 확인. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울특별시 교통 요금 안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -56,13 +56,13 @@
       "claim_value": "1,200원",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울특별시 교통 요금 안내",
           "url": "https://news.seoul.go.kr/traffic/traffic_price",
-          "observed_at": "2026-06-27",
+          "observed_at": "2026-12-26",
           "note": "서울특별시 교통정책과 공식 교통요금 안내 페이지에 명시된 마을버스 교통카드 기본요금. 조조할인 예시(06:30 이전 마을버스 첫 승차 960원 = 1,200원의 80%)로 교차 확인. 공공누리 제4유형.",
           "source_authority": "official"
         }
@@ -70,8 +70,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "서울특별시 공식 교통요금 안내 페이지(news.seoul.go.kr)에서 직접 확인. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울특별시 교통 요금 안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -88,13 +88,13 @@
       "claim_value": "기본요금의 20% 할인",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울특별시 교통 요금 안내",
           "url": "https://news.seoul.go.kr/traffic/traffic_price",
-          "observed_at": "2026-06-27",
+          "observed_at": "2026-12-26",
           "note": "서울특별시 교통정책과 공식 안내: 교통카드로 오전 6시 30분 이전 대중교통 첫 승차 시 해당 수단 기본요금에서 20% 할인. 공공누리 제4유형.",
           "source_authority": "official"
         }
@@ -102,8 +102,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "서울특별시 공식 교통요금 안내 페이지(news.seoul.go.kr)에서 직접 확인. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울특별시 교통 요금 안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",

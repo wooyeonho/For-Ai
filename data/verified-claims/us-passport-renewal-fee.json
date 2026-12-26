@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-27",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "us-passport-renewal-fee-adult",
@@ -24,22 +24,22 @@
       "claim_value": "$130",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "U.S. Department of State — Passport Fees",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
-          "observed_at": "2026-06-27",
-          "note": "Official fees page lists the adult passport book application fee as $130. Renewal by mail (Form DS-82) pays the application fee only; the $35 acceptance facility fee does not apply to mail renewals. Confirmed 2026-06-27.",
+          "url": "https://travel.state.gov/en/passports/apply/help/fees.html",
+          "observed_at": "2026-12-26",
+          "note": "Adult passport book application fee $130; a renewal with Form DS-82 does not pay the acceptance fee.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from travel.state.gov official Passport Fees page. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Passport Fees on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US",
       "country": "US",
@@ -74,22 +74,22 @@
       "claim_value": "$30",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "U.S. Department of State — Passport Fees",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
-          "observed_at": "2026-06-27",
-          "note": "Official fees page lists the adult passport card application fee as $30. Renewal by mail (Form DS-82) pays the application fee only; the $35 acceptance facility fee does not apply to mail renewals. Confirmed 2026-06-27.",
+          "url": "https://travel.state.gov/en/passports/apply/help/fees.html",
+          "observed_at": "2026-12-26",
+          "note": "Adult passport card application fee $30.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from travel.state.gov official Passport Fees page. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Passport Fees on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US",
       "country": "US",
@@ -106,22 +106,22 @@
       "claim_value": "4-6 weeks",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "U.S. Department of State — Get Your Processing Time",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
-          "observed_at": "2026-06-27",
-          "note": "Official processing times page (Last Updated April 16, 2026) states routine processing takes 4-6 weeks and expedited 2-3 weeks. Mailing time (up to 2 weeks each way) is separate. Processing time changes seasonally with demand.",
+          "title": "U.S. Department of State — Processing times",
+          "url": "https://travel.state.gov/en/passports/apply/get-fast.html",
+          "observed_at": "2026-12-26",
+          "note": "Routine processing 4-6 weeks. Mailing time is separate.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from travel.state.gov official Processing Times page. 2026-06-27 기준. Seasonal value — re-verify regularly. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Processing times on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US",
       "country": "US",
@@ -138,22 +138,22 @@
       "claim_value": "2-3 weeks",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "U.S. Department of State — Get Your Processing Time",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/processing-times.html",
-          "observed_at": "2026-06-27",
-          "note": "Official processing times page states expedited processing takes 2-3 weeks. Mailing time is separate.",
+          "title": "U.S. Department of State — Processing times",
+          "url": "https://travel.state.gov/en/passports/apply/get-fast.html",
+          "observed_at": "2026-12-26",
+          "note": "Expedited processing 2-3 weeks. Mailing time is separate.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from travel.state.gov official Processing Times page. 2026-06-27 기준. Seasonal value — re-verify regularly. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Processing times on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US",
       "country": "US",
@@ -185,25 +185,25 @@
       "claim_id": "us-passport-renewal-application-channel",
       "field_path": "application_channel",
       "claim_text": "US passport renewal application channel",
-      "claim_value": "By mail with Form DS-82 when eligible",
+      "claim_value": "By mail with Form DS-82 when eligible (online renewal is also open to some applicants aged 25 or older)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "U.S. Department of State — Passport Fees",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
-          "observed_at": "2026-06-27",
-          "note": "Official fees guidance distinguishes DS-82 mail renewals from applications that require an acceptance facility fee.",
+          "title": "U.S. Department of State — Renew your passport by mail",
+          "url": "https://travel.state.gov/en/passports/renew-replace/mail.html",
+          "observed_at": "2026-12-26",
+          "note": "Renew by mail with Form DS-82 if you meet the listed requirements.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from travel.state.gov official Passport Fees page. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Renew your passport by mail on 2026-12-26. Previous value: By mail with Form DS-82 when eligible."
       },
       "jurisdiction": "US",
       "country": "US",
@@ -217,16 +217,16 @@
       "claim_id": "us-passport-renewal-official-page",
       "field_path": "official_page",
       "claim_text": "Official government page for US passport renewal fees",
-      "claim_value": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
+      "claim_value": "https://travel.state.gov/en/passports/apply/help/fees.html",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "U.S. Department of State — Passport Fees",
-          "url": "https://travel.state.gov/content/travel/en/passports/how-apply/fees.html",
-          "observed_at": "2026-06-27",
+          "url": "https://travel.state.gov/en/passports/apply/help/fees.html",
+          "observed_at": "2026-12-26",
           "note": "Official U.S. Department of State passport fees page.",
           "source_authority": "official"
         }
@@ -234,8 +234,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Official government source URL captured for the fee document."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against U.S. Department of State — Passport Fees on 2026-12-26. Previous value: https://travel.state.gov/content/travel/en/passports/how-apply/fees.html."
       },
       "jurisdiction": "US",
       "country": "US",

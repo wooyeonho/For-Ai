@@ -120,7 +120,6 @@ export function rateLimitResponse(result: RateLimitResult): NextResponse {
       error: "rate_limit_exceeded",
       tier: result.tier,
       retry_after_seconds: retryAfter,
-      upgrade_url: "/api-docs#pricing",
     },
     {
       status: 429,
