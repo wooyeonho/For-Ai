@@ -9,7 +9,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-29",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "nsw-adult-opal-daily-cap-mon-thu",
@@ -18,14 +18,14 @@
       "claim_value": "$19.30",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Transport for NSW — Adult Opal fares",
           "publisher": "Transport for NSW",
           "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official Adult Opal fares page states adult travel is capped at $19.30 a day on Mondays to Thursdays.",
           "source_authority": "official"
         }
@@ -33,8 +33,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Transport for NSW official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Transport for NSW — Adult Opal fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "AU-NSW",
       "country": "AU",
@@ -49,14 +49,14 @@
       "claim_value": "$9.65",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Transport for NSW — Adult Opal fares",
           "publisher": "Transport for NSW",
           "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official Adult Opal fares page states adult travel is capped at $9.65 on Fridays, Saturdays, Sundays and public holidays.",
           "source_authority": "official"
         }
@@ -64,8 +64,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Transport for NSW official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Transport for NSW — Adult Opal fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "AU-NSW",
       "country": "AU",
@@ -80,14 +80,14 @@
       "claim_value": "$50.00",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Transport for NSW — Adult Opal fares",
           "publisher": "Transport for NSW",
           "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official Adult Opal fares page states adult travel is capped at $50 a week.",
           "source_authority": "official"
         }
@@ -95,8 +95,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Transport for NSW official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Transport for NSW — Adult Opal fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "AU-NSW",
       "country": "AU",
@@ -111,14 +111,14 @@
       "claim_value": "30% discount",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "Transport for NSW — Adult Opal fares",
           "publisher": "Transport for NSW",
           "url": "https://transportnsw.info/tickets-fares/fares/adult-opal-fares",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official Adult Opal fares page states customers receive a 30% fare discount on metro/train, bus and light rail services when travelling on Fridays, weekends, public holidays and outside peak times.",
           "source_authority": "official"
         }
@@ -126,8 +126,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Transport for NSW official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Transport for NSW — Adult Opal fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "AU-NSW",
       "country": "AU",

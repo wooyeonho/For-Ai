@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-28",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "resident-id-reissue-fee-amount",
@@ -24,13 +24,13 @@
       "claim_value": "5,000원 (IC칩 미포함) / 10,000원 (IC칩 포함)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-28",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "정부24 — 주민등록증 재발급 신청 민원안내",
           "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000018",
-          "observed_at": "2026-06-28",
+          "observed_at": "2026-12-26",
           "note": "정부24 공식 민원안내: 수수료 IC칩 미포함 5,000원 / IC칩 포함 10,000원. 담당기관 행정안전부 주민과. 근거 주민등록법 제27조·시행령 제40조.",
           "source_authority": "official"
         }
@@ -38,8 +38,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-28",
-        "note": "정부24(gov.kr) 공식 민원안내 페이지에서 직접 확인. 2026-06-28 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 정부24 — 주민등록증 재발급 신청 민원안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -56,13 +56,13 @@
       "claim_value": "총 14일 (법정 처리기간)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-28",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "정부24 — 주민등록증 재발급 신청 민원안내",
           "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000018",
-          "observed_at": "2026-06-28",
+          "observed_at": "2026-12-26",
           "note": "정부24 공식 민원안내: 처리기간 총 14일. 일부 지자체는 즉시발급 서비스를 제공할 수 있으나 법정 처리기간은 14일.",
           "source_authority": "official"
         }
@@ -70,8 +70,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-28",
-        "note": "정부24(gov.kr) 공식 민원안내 페이지에서 직접 확인. 2026-06-28 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 정부24 — 주민등록증 재발급 신청 민원안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -142,13 +142,13 @@
       "claim_value": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000018",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-28",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "정부24 — 주민등록증 재발급 신청 민원안내",
           "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000018",
-          "observed_at": "2026-06-28",
+          "observed_at": "2026-12-26",
           "note": "정부24 주민등록증 재발급 신청 공식 민원안내 페이지.",
           "source_authority": "official"
         }
@@ -156,8 +156,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-28",
-        "note": "공식 정부 출처 URL을 문서 claim으로 기록."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 정부24 — 주민등록증 재발급 신청 민원안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",

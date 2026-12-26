@@ -9,7 +9,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-29",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "ttc-adult-single-fare",
@@ -18,14 +18,14 @@
       "claim_value": "$3.30",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "TTC — Fares and passes",
           "publisher": "Toronto Transit Commission (TTC)",
           "url": "https://www.ttc.ca/Fares-and-passes",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official TTC fares page states the TTC adult fare is $3.30 when tapping Interac debit/credit or mobile wallet.",
           "source_authority": "official"
         }
@@ -33,8 +33,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Toronto Transit Commission (TTC) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against TTC — Fares and passes on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "CA-ON",
       "country": "CA",
@@ -45,27 +45,27 @@
     {
       "claim_id": "ttc-adult-monthly-pass",
       "field_path": "pass.adult_monthly",
-      "claim_text": "TTC adult monthly pass price",
-      "claim_value": "$156.00",
+      "claim_text": "TTC adult monthly pass availability",
+      "claim_value": "Discontinued on August 31, 2026 (replaced by monthly fare capping: free after 47 fares in a calendar month)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "TTC — Fares and passes",
           "publisher": "Toronto Transit Commission (TTC)",
           "url": "https://www.ttc.ca/Fares-and-passes",
-          "observed_at": "2026-06-29",
-          "note": "Official TTC monthly pass table lists Adult monthly pass as $156.00.",
+          "observed_at": "2026-12-26",
+          "note": "Most TTC Monthly and 12-Month passes were discontinued on August 31, 2026, when monthly fare capping came into effect.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Toronto Transit Commission (TTC) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against TTC — Fares and passes on 2026-12-26. Previous value: $156.00."
       },
       "jurisdiction": "CA-ON",
       "country": "CA",
@@ -76,27 +76,27 @@
     {
       "claim_id": "ttc-youth-senior-monthly-pass",
       "field_path": "pass.youth_senior_monthly",
-      "claim_text": "TTC youth or senior monthly pass price",
-      "claim_value": "$128.15",
+      "claim_text": "TTC youth and senior monthly pass availability",
+      "claim_value": "Discontinued on August 31, 2026 (replaced by monthly fare capping: free after 47 fares in a calendar month)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "TTC — Fares and passes",
           "publisher": "Toronto Transit Commission (TTC)",
           "url": "https://www.ttc.ca/Fares-and-passes",
-          "observed_at": "2026-06-29",
-          "note": "Official TTC monthly pass table lists Youth (13-19) or Senior (65+) monthly pass as $128.15.",
+          "observed_at": "2026-12-26",
+          "note": "TTC Youth Monthly Pass and TTC Senior Monthly Pass are listed as no longer available for purchase.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Toronto Transit Commission (TTC) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against TTC — Fares and passes on 2026-12-26. Previous value: $128.15."
       },
       "jurisdiction": "CA-ON",
       "country": "CA",
@@ -108,26 +108,26 @@
       "claim_id": "ttc-adult-twelve-month-pass",
       "field_path": "pass.adult_12_month",
       "claim_text": "TTC adult 12-month pass monthly price",
-      "claim_value": "$143.00",
+      "claim_value": "$143.00 per month (12-month contract)",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "TTC — Fares and passes",
           "publisher": "Toronto Transit Commission (TTC)",
           "url": "https://www.ttc.ca/Fares-and-passes",
-          "observed_at": "2026-06-29",
-          "note": "Official TTC monthly pass table lists Adult 12 Month Pass as $143.00.",
+          "observed_at": "2026-12-26",
+          "note": "Adult 12-Month Pass is still available for purchase at $143.00.",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Toronto Transit Commission (TTC) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against TTC — Fares and passes on 2026-12-26. Previous value: $143.00."
       },
       "jurisdiction": "CA-ON",
       "country": "CA",

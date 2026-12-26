@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "static",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-22",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "move-in-report-deadline-days",
@@ -24,22 +24,22 @@
       "claim_value": "14일 이내",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-22",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "law",
           "title": "주민등록법 제16조 (거주지의 이동)",
-          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1012776409",
-          "observed_at": "2026-06-22",
-          "note": "제16조 제1항: '신거주지에 전입한 날부터 14일 이내에 신거주지의 시장·군수 또는 구청장에게 전입신고를 하여야 한다'",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033008615",
+          "observed_at": "2026-12-26",
+          "note": "신거주지에 전입한 날부터 14일 이내에 신고 (제16조제1항).",
           "source_authority": "legal"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "admin",
-        "verified_at": "2026-06-22",
-        "note": "국가법령정보센터에서 주민등록법 제16조 원문 직접 확인. 법률 제20677호 (2025.1.21. 타법개정, 시행 2025.7.22.)"
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 주민등록법 제16조 (거주지의 이동) on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -56,22 +56,22 @@
       "claim_value": "5만원 이하",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-22",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "law",
-          "title": "주민등록법 제40조 제4항 (과태료)",
-          "url": "https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?ccfNo=4&cciNo=1&cnpClsNo=1&csmSeq=666",
-          "observed_at": "2026-06-22",
-          "note": "'정당한 사유 없이 전입신고를 14일 이내에 하지 않은 경우 5만원 이하의 과태료가 부과됩니다 (주민등록법 제40조 제4항)'",
+          "title": "주민등록법 제40조 (과태료)",
+          "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033009587",
+          "observed_at": "2026-12-26",
+          "note": "정당한 사유 없이 기간 내 신고하지 않으면 5만원 이하의 과태료 (제40조제4항).",
           "source_authority": "legal"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "admin",
-        "verified_at": "2026-06-22",
-        "note": "찾기쉬운 생활법령 정보 (법제처 사이트)에서 과태료 조항 확인"
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 주민등록법 제40조 (과태료) on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",

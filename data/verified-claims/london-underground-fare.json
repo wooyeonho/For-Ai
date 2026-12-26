@@ -15,31 +15,31 @@
   "risk_tier": "low",
   "update_frequency": "annual",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-27",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "tfl-zone1-adult-oyster-peak",
       "field_path": "fare.base",
       "claim_text": "London Underground Zone 1 adult pay-as-you-go Oyster peak fare",
-      "claim_value": "£2.90",
+      "claim_value": "£3.10",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "Mayor of London / GLA — MD3464 March 2026 TfL fare changes (Annex Table A1, Zones 1-6 PAYG rail fares)",
+          "title": "Mayor of London / GLA — MD3464 March 2026 TfL fare changes",
           "url": "https://www.london.gov.uk/md3464-march-2026-transport-london-fare-changes",
-          "observed_at": "2026-06-27",
-          "note": "Official Mayoral Decision setting TfL fares from March 2026. Adult PAYG single fare for a journey including Zone 1 (1 zone): peak £2.90. Peak times: Mon-Fri 06:30-09:30 and 16:00-19:00 (excluding public holidays).",
+          "observed_at": "2026-12-26",
+          "note": "Adult pay as you go, Zone 1 only, peak: £3.10 from 1 March 2026. TfL's 2027-28 budget submission assumes a fares increase in March 2027 (not yet decided).",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from london.gov.uk official Mayoral fare decision (MD3464) and Annex Table A1. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Mayor of London / GLA — MD3464 March 2026 TfL fare changes on 2026-12-26. Previous value: £2.90."
       },
       "jurisdiction": "GB",
       "country": "GB",
@@ -53,25 +53,25 @@
       "claim_id": "tfl-zone1-adult-oyster-offpeak",
       "field_path": "fare.base",
       "claim_text": "London Underground Zone 1 adult pay-as-you-go Oyster off-peak fare",
-      "claim_value": "£2.80",
+      "claim_value": "£3.00",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "Mayor of London / GLA — MD3464 March 2026 TfL fare changes (Table 1.2, Adult PAYG fares including Zone 1)",
+          "title": "Mayor of London / GLA — MD3464 March 2026 TfL fare changes",
           "url": "https://www.london.gov.uk/md3464-march-2026-transport-london-fare-changes",
-          "observed_at": "2026-06-27",
-          "note": "Official Mayoral Decision setting TfL fares from March 2026. Adult PAYG single fare for a journey including Zone 1 (1 zone): off-peak £2.80. Off-peak fares apply at all other times outside the peak windows.",
+          "observed_at": "2026-12-26",
+          "note": "Adult pay as you go, Zone 1 only, off-peak: £3.00 from 1 March 2026. TfL's 2027-28 budget submission assumes a fares increase in March 2027 (not yet decided).",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from london.gov.uk official Mayoral fare decision (MD3464), Table 1.2. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Mayor of London / GLA — MD3464 March 2026 TfL fare changes on 2026-12-26. Previous value: £2.80."
       },
       "jurisdiction": "GB",
       "country": "GB",
@@ -88,22 +88,22 @@
       "claim_value": "£8.90",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-27",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
-          "title": "Transport for London — Adult caps and Travelcard prices (2026) / Fare capping",
-          "url": "https://tfl.gov.uk/fares/find-fares/capping",
-          "observed_at": "2026-06-27",
-          "note": "Official TfL fare capping page and content.tfl.gov.uk/adult-fares.pdf (Adult rate prices 2026): Zone 1 only daily anytime pay-as-you-go cap £8.90 (Monday-Sunday cap £44.70). Same £8.90 daily cap applies to Zones 1-2.",
+          "title": "Mayor of London / GLA — MD3464 March 2026 TfL fare changes",
+          "url": "https://www.london.gov.uk/md3464-march-2026-transport-london-fare-changes",
+          "observed_at": "2026-12-26",
+          "note": "Zone 1-2 daily cap £8.90. TfL's 2027-28 budget submission assumes a fares increase in March 2027 (not yet decided).",
           "source_authority": "official"
         }
       ],
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-27",
-        "note": "Read directly from tfl.gov.uk official Fare capping page and official Adult fares PDF. 2026-06-27 기준. 최종 사람 승인 대기."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against Mayor of London / GLA — MD3464 March 2026 TfL fare changes on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "GB",
       "country": "GB",

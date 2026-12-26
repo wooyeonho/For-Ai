@@ -3,9 +3,9 @@
   "slug": "seoul-metro-base-fare",
   "canonical_slug": "seoul-metro-base-fare",
   "type": "transport.metro",
-  "name": "서울 지하철 기본요금 (2025년)",
+  "name": "서울 지하철 기본요금 (2025년 6월 28일 인상 반영)",
   "localized_title": {
-    "ko": "서울 지하철 기본요금 (2025년)"
+    "ko": "서울 지하철 기본요금 (2025년 6월 28일 인상 반영)"
   },
   "lang": "ko",
   "country": "KR",
@@ -15,7 +15,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-22",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "seoul-metro-fare-adult-card",
@@ -24,13 +24,13 @@
       "claim_value": "1,550원",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-22",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울교통공사 운임안내",
           "url": "https://www.seoulmetro.co.kr/en/page.do?menuIdx=354",
-          "observed_at": "2026-06-22",
+          "observed_at": "2026-12-26",
           "note": "이용거리별 운임표 '10Km까지' 성인 교통카드 기본요금",
           "source_authority": "official"
         }
@@ -38,8 +38,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "admin",
-        "verified_at": "2026-06-22",
-        "note": "서울교통공사 공식 운임안내 페이지에서 직접 확인. 2025.6.28 요금 인상 반영."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울교통공사 운임안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -56,13 +56,13 @@
       "claim_value": "900원",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-22",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울교통공사 운임안내",
           "url": "https://www.seoulmetro.co.kr/en/page.do?menuIdx=354",
-          "observed_at": "2026-06-22",
+          "observed_at": "2026-12-26",
           "note": "이용거리별 운임표 '10Km까지' 청소년 교통카드 기본요금",
           "source_authority": "official"
         }
@@ -70,8 +70,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "admin",
-        "verified_at": "2026-06-22",
-        "note": "서울교통공사 공식 운임안내 페이지에서 직접 확인"
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울교통공사 운임안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",
@@ -88,13 +88,13 @@
       "claim_value": "550원",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-22",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "서울교통공사 운임안내",
           "url": "https://www.seoulmetro.co.kr/en/page.do?menuIdx=354",
-          "observed_at": "2026-06-22",
+          "observed_at": "2026-12-26",
           "note": "이용거리별 운임표 '10Km까지' 어린이 교통카드 기본요금",
           "source_authority": "official"
         }
@@ -102,8 +102,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "admin",
-        "verified_at": "2026-06-22",
-        "note": "서울교통공사 공식 운임안내 페이지에서 직접 확인"
+        "verified_at": "2026-12-26",
+        "note": "Re-read against 서울교통공사 운임안내 on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "KR",
       "country": "KR",

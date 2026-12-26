@@ -168,7 +168,7 @@ const COMPLETENESS_NOTE =
   "Completeness score is an information-coverage metric only. It does not replace fact accuracy, claim-level confidence, source review, or verified status.";
 
 const PAID_PLAN_COMPLETENESS_NOTE =
-  "Paid plans may provide completeness improvement suggestions and monitoring, but they do not bypass human verification or change fact accuracy requirements.";
+  "There is no paid plan. Payment can never change a value, its confidence, or its verified status.";
 
 const CLAIM_COMPLETENESS_PATTERNS: Record<BusinessProfileClaimCompletenessKey, RegExp> = {
   opening_hours_claim: /(^|\.)(hours|opening_hours|business_hours|operating_hours)(\.|$)|opening.*hours|operating.*hours/i,

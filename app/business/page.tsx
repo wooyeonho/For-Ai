@@ -59,7 +59,6 @@ export default async function BusinessWaitlistPage({
             <option value="profile_and_corrections">Verified profile + correction tools</option>
             <option value="risk_monitoring">AI answer risk monitoring</option>
             <option value="sponsored_only">Sponsored placement only</option>
-            <option value="enterprise">Enterprise/API/data licensing</option>
           </select>
         </label>
         <label style={{ display: "grid", gap: 6, marginBottom: 12 }}>

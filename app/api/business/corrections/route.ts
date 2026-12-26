@@ -81,7 +81,7 @@ export async function POST(request: Request) {
   // Priority/urgent corrections require pro+ tier
   if (priority !== "standard" && profile.tier === "free") {
     return NextResponse.json(
-      { error: "Priority corrections require Pro or Enterprise tier" },
+      { error: "Only standard priority is available" },
       { status: 403 },
     );
   }

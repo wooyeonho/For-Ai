@@ -9,7 +9,7 @@
   "risk_tier": "low",
   "update_frequency": "event_based",
   "disclaimer_type": "check_official_source",
-  "last_verified_at": "2026-06-29",
+  "last_verified_at": "2026-12-26",
   "claims": [
     {
       "claim_id": "mta-subway-local-bus-base-fare",
@@ -18,14 +18,14 @@
       "claim_value": "$3.00",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "MTA — Subway and bus fares",
           "publisher": "Metropolitan Transportation Authority (MTA)",
           "url": "https://www.mta.info/fares-tolls/subway-bus",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official page states the fare is $3 for most riders on subways and local, limited, rush, and Select Bus Service buses.",
           "source_authority": "official"
         }
@@ -33,8 +33,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Metropolitan Transportation Authority (MTA) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against MTA — Subway and bus fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US-NY",
       "country": "US",
@@ -49,14 +49,14 @@
       "claim_value": "$7.25",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "MTA — Subway and bus fares",
           "publisher": "Metropolitan Transportation Authority (MTA)",
           "url": "https://www.mta.info/fares-tolls/subway-bus",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official page states express buses cost $7.25.",
           "source_authority": "official"
         }
@@ -64,8 +64,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Metropolitan Transportation Authority (MTA) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against MTA — Subway and bus fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US-NY",
       "country": "US",
@@ -80,14 +80,14 @@
       "claim_value": "$35 per 7-day period",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "MTA — Subway and bus fares",
           "publisher": "Metropolitan Transportation Authority (MTA)",
           "url": "https://www.mta.info/fares-tolls/subway-bus",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official page states riders will not spend more than $35 a week on subway and local bus fares using the same OMNY payment method.",
           "source_authority": "official"
         }
@@ -95,8 +95,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Metropolitan Transportation Authority (MTA) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against MTA — Subway and bus fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US-NY",
       "country": "US",
@@ -111,14 +111,14 @@
       "claim_value": "One free transfer within two hours",
       "confidence": "high",
       "status": "verified",
-      "last_verified_at": "2026-06-29",
+      "last_verified_at": "2026-12-26",
       "sources": [
         {
           "source_type": "official",
           "title": "MTA — Subway and bus fares",
           "publisher": "Metropolitan Transportation Authority (MTA)",
           "url": "https://www.mta.info/fares-tolls/subway-bus",
-          "observed_at": "2026-06-29",
+          "observed_at": "2026-12-26",
           "note": "Official page states riders get one free transfer within two hours of paying their fare.",
           "source_authority": "official"
         }
@@ -126,8 +126,8 @@
       "verification_event": {
         "event_type": "source_verified",
         "actor": "ai-source-fetch",
-        "verified_at": "2026-06-29",
-        "note": "Read directly from Metropolitan Transportation Authority (MTA) official fare page on 2026-06-29. Final human approval pending."
+        "verified_at": "2026-12-26",
+        "note": "Re-read against MTA — Subway and bus fares on 2026-12-26. Value unchanged."
       },
       "jurisdiction": "US-NY",
       "country": "US",
