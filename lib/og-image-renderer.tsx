@@ -35,10 +35,16 @@ export const SOCIAL_IMAGE_CACHE_CONTROL = "public, max-age=600, s-maxage=600";
 
 const UNSUPPORTED_SCRIPT = /[^\u0000-\u024f\u2000-\u206f\u20a0-\u20cf\uac00-\ud7a3]/u;
 const HANGUL_SYLLABLE = /[\uac00-\ud7a3]/gu;
-const SOCIAL_IMAGE_HANGUL_GLYPHS = new Set(Array.from(readFileSync(
-  join(process.cwd(), "assets/fonts/nanum-gothic-for-ai-hangul.glyphs.txt"),
-  "utf8",
-).trim()));
+
+// Read on first use, never at import: the wiki page imports this module for image metadata,
+// but its server function is deployed without the font files.
+let hangulGlyphs: Set<string> | undefined;
+function getHangulGlyphs(): Set<string> {
+  return hangulGlyphs ??= new Set(Array.from(readFileSync(
+    join(process.cwd(), "assets/fonts/nanum-gothic-for-ai-hangul.glyphs.txt"),
+    "utf8",
+  ).trim()));
+}
 
 const CLAIM_STATUS_TO_PRESENTATION = {
   verified: "verified",
@@ -100,7 +106,7 @@ function englishCanonicalTitle(bundle: RegistryDocumentBundle): string | null {
 
 function requiresEnglishFallback(headline: string): boolean {
   if (UNSUPPORTED_SCRIPT.test(headline)) return true;
-  return Array.from(headline.matchAll(HANGUL_SYLLABLE)).some(([glyph]) => !SOCIAL_IMAGE_HANGUL_GLYPHS.has(glyph));
+  return Array.from(headline.matchAll(HANGUL_SYLLABLE)).some(([glyph]) => !getHangulGlyphs().has(glyph));
 }
 
 export function getSocialImageHeadline(
@@ -205,13 +211,15 @@ export function buildSocialImageViewModel(bundle: RegistryDocumentBundle, locale
   };
 }
 
-const fontDataPromise = Promise.all([
+const loadFontData = () => Promise.all([
   readFile(join(process.cwd(), "node_modules/@fontsource/nanum-gothic/files/nanum-gothic-latin-400-normal.woff")),
   readFile(join(process.cwd(), "assets/fonts/nanum-gothic-for-ai-hangul.woff")),
 ]);
 
+let fontData: ReturnType<typeof loadFontData> | undefined;
+
 export async function getSocialImageFonts() {
-  const [latin, hangul] = await fontDataPromise;
+  const [latin, hangul] = await (fontData ??= loadFontData());
   return [
     { name: "Nanum Gothic", data: latin, style: "normal" as const, weight: 400 as const },
     { name: "Nanum Gothic", data: hangul, style: "normal" as const, weight: 400 as const },
