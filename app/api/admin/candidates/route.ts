@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
 import { adminErrorResponse, logAdminAuditEvent, requireAdmin, supabaseAdmin } from "@/lib/admin-api";
+import { consensusFromCurrentModels } from "@/lib/ai-providers";
 import { findDuplicateDocuments } from "@/lib/duplicate-detection";
 import { DEFAULT_LOCALE, LOCALE_CONFIG, isValidLocale } from "@/lib/i18n/locales";
 
@@ -50,7 +51,15 @@ export async function GET(request: Request) {
   if (sourceHints === "without") query = query.or("source_hints.eq.[],source_hints.is.null");
   const { data: fetched, error } = await query;
   if (error) return adminErrorResponse("admin.candidates.list", error, 500);
-  const data = sortCandidatesByPriority(fetched ?? []);
+  // Scores from models that were replaced are not ranked against scores from the current ones.
+  const current: Record<string, unknown>[] = [];
+  const previous: Record<string, unknown>[] = [];
+  for (const row of fetched ?? []) {
+    if (row.consensus_level && !consensusFromCurrentModels(row.generation_model)) {
+      previous.push({ ...row, consensus_level: null, consensus_score: null, consensus_previous_model: true });
+    } else current.push(row);
+  }
+  const data = sortCandidatesByPriority([...current, ...previous]);
   await logAdminAuditEvent(sb, request, "admin.candidates.list", {
     status,
     result_count: data?.length ?? 0,

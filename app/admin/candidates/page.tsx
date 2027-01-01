@@ -11,7 +11,7 @@ interface Candidate {
   claims:{question:string;placeholder_value:string}[];
   source_hints:{url:string;title:string}[];
   status:string;source:string;generation_model?:string;created_at:string;
-  consensus_score?:number;consensus_level?:string;lang?:string;country?:string;duplicate_detection?:DuplicateDetectionResult;
+  consensus_score?:number;consensus_level?:string;consensus_previous_model?:boolean;lang?:string;country?:string;duplicate_detection?:DuplicateDetectionResult;
 }
 const CONSENSUS_STYLE:Record<string,{bg:string;color:string}> = {
   unanimous:{bg:"#dcfce7",color:"#15803d"},
@@ -94,6 +94,7 @@ export default function CandidatesPage(){
                   {c.source_hints?.length>0
                     ? <span style={{fontSize:11,padding:"2px 8px",borderRadius:12,fontWeight:600,background:"#ecfdf5",color:"#047857"}}>출처 힌트 있음</span>
                     : <span style={{fontSize:11,padding:"2px 8px",borderRadius:12,fontWeight:700,background:"#fef3c7",color:"#92400e"}}>⚠ 출처 힌트 없음</span>}
+                  {c.consensus_previous_model&&<span style={{fontSize:11,padding:"2px 8px",borderRadius:12,fontWeight:600,background:"#f3f4f6",color:"#4b5563"}}>이전 모델 점수 · 비교하지 않음</span>}
                   {c.consensus_level&&(
                     <span style={{fontSize:11,padding:"2px 8px",borderRadius:12,fontWeight:600,...(CONSENSUS_STYLE[c.consensus_level]??{bg:"#f3f4f6",color:"#6b7280"}),background:(CONSENSUS_STYLE[c.consensus_level]?.bg??"#f3f4f6")}}>
                       {c.consensus_level}{c.consensus_score!=null?` ${Math.round(c.consensus_score*100)}%`:""}

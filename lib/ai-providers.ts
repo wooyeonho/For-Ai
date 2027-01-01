@@ -68,14 +68,14 @@ export const AI_PROVIDERS: Record<AIProviderKey, AIProviderConfig> = {
   },
   gpt: {
     key: "gpt",
-    label: "OpenAI GPT-4o",
-    model: "gpt-4o",
+    label: "OpenAI GPT-6 Luna",
+    model: "gpt-6-luna", // gpt-4o shuts down 2027-01-14: https://developers.openai.com/api/docs/deprecations
     endpoint: "https://api.openai.com/v1/chat/completions",
     envKey: "OPENAI_API_KEY",
     supportsWebSearch: false,
     weight: 1.0,
     vendorGroup: "openai",
-    estimatedCostPer1kTokensUsd: 0.00375,
+    estimatedCostPer1kTokensUsd: 0.0003, // $0.10 in / $0.50 out per 1M tokens, even split
   },
   grok: {
     key: "grok",
@@ -139,6 +139,21 @@ export function providerVendorGroup(key: string): string {
 
 export function providerEstimatedCostPer1kTokensUsd(key: string): number {
   return (AI_PROVIDERS as Record<string, AIProviderConfig>)[key]?.estimatedCostPer1kTokensUsd ?? 0.001;
+}
+
+// The order providers are asked in. It was cheapest-first until gpt became cheaper than the
+// others; it stays as it was so web-search answers still come before gpt.
+export const PROVIDER_CALL_ORDER: AIProviderKey[] = ["gemini", "grok", "nvidia", "nvidia_llama_70b", "nvidia_nemotron_70b", "nvidia_llama_8b", "perplexity", "gpt"];
+
+// A consensus score only means something next to scores from the same models. New rows keep the
+// whole panel in generation_model ("perplexity/sonar-pro + gpt/gpt-6-luna"). Rows saved before
+// that, or scored with a model that was replaced since, do not count as current.
+export function consensusFromCurrentModels(generationModel: unknown): boolean {
+  const panel = String(generationModel ?? "").split(" + ");
+  return panel.length > 1 && panel.every((entry) => {
+    const slash = entry.indexOf("/");
+    return (AI_PROVIDERS as Record<string, AIProviderConfig>)[entry.slice(0, slash)]?.model === entry.slice(slash + 1);
+  });
 }
 
 export function providerSupportsWebSearch(key: string): boolean {
@@ -306,6 +321,7 @@ async function callOpenAI(
   const apiKey = getApiKey(config);
   if (!apiKey) return withMetrics(config, req, startedAt, { provider: config.key, model: config.model, content: "", error: "API key not configured" });
 
+  const maxTokens = Math.min(Math.max(req.maxOutputTokens ?? 4096, 256), 8192);
   const res = await fetch(config.endpoint, {
     method: "POST",
     headers: {
@@ -318,9 +334,12 @@ async function callOpenAI(
         { role: "system", content: req.systemPrompt },
         { role: "user", content: req.userPrompt },
       ],
-      temperature: req.temperature ?? 0.3,
-      max_tokens: Math.min(Math.max(req.maxOutputTokens ?? 4096, 256), 8192),
+      // gpt-6 models replace max_tokens and only take the default temperature.
+      ...(config.key === "gpt"
+        ? { max_completion_tokens: maxTokens, reasoning_effort: "none", store: false }
+        : { temperature: req.temperature ?? 0.3, max_tokens: maxTokens }),
     }),
+    signal: AbortSignal.timeout(60_000),
   });
 
   if (!res.ok) {
