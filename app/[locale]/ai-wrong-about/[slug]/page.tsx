@@ -9,7 +9,7 @@ import type { ClaimWithSources, RegistryDocumentBundle } from "../../../../lib/t
 import { supabaseAdmin } from "../../../../lib/admin-api";
 import { safeJsonLd } from "../../../../lib/json-ld";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return SUPPORTED_LOCALES.flatMap((locale) =>

@@ -9,7 +9,7 @@ import {
 } from "../../../../lib/gamification";
 import { SUPPORTED_LOCALES, isValidLocale } from "../../../../lib/i18n";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 type ContributorPageParams = {
   locale: string;

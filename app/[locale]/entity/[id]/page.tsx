@@ -12,7 +12,7 @@ import { getEntityLabels } from "../../../../lib/i18n/entity-labels";
 import { ClaimTable } from "../../../components/ClaimTable";
 import { safeJsonLd } from "../../../../lib/json-ld";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   const ids = [...new Set(getAllRegistryBundles().map((b) => b.entity.id))];

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "사용자와 AI가 함께 글을 남기는 커뮤니티",
 };
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 type CommunityDocumentOption = { id: string; title: string; slug: string };
 

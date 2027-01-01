@@ -6,7 +6,7 @@ import { getClaimCitationStatus, getDocumentCitationStatus, UNKNOWN_FACT_TEXT } 
 import { DEFAULT_LOCALE, isValidLocale, SUPPORTED_LOCALES } from "../../../../lib/i18n";
 import type { ClaimWithSources, RegistryDocumentBundle } from "../../../../lib/types";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 const MAX_COMPARISON_ENTITIES = 4;
 
