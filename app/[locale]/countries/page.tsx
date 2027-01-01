@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { getRegistryIndex, type RegistryIndexItem } from "../../../lib/registry-index";
 import { SUPPORTED_LOCALES, isValidLocale, type SupportedLocale } from "../../../lib/i18n";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Countries registry index | For-Ai",

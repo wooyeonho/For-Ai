@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { LOCALE_CONFIG, SUPPORTED_LOCALES, isValidLocale } from "../../../lib/i18n";
 import { getTopicCategorySummaries } from "../../../lib/topic-categories";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 type TopicsParams = { locale: string };
 

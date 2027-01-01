@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { getCoverageSummary } from "../../../lib/registry-index";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 function NumberCard({ label, value }: { label: string; value: number }) {
   return (

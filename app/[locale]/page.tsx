@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "A global claim-level fact registry where AI, search engines, and humans cite the same facts from the same verified sources. Every claim has confidence, sources, and verification status.",
 };
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export default async function LocaleHomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

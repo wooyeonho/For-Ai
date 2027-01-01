@@ -25,7 +25,7 @@ import { getBusinessProfileRiskDashboard } from "../../../../lib/entity-profile"
 import { getActiveSponsoredPlacementsForEntity } from "../../../../lib/sponsored-placements";
 import { safeJsonLd } from "../../../../lib/json-ld";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   const bundles = getAllRegistryBundles();

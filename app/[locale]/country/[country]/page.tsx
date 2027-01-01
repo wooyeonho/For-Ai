@@ -7,7 +7,7 @@ import { getRegistryIndex, type RegistryIndexItem } from "../../../../lib/regist
 import { SUPPORTED_LOCALES, getTranslations, isValidLocale } from "../../../../lib/i18n";
 import type { SupportedLocale } from "../../../../lib/i18n";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 type CountryPageParams = {
   locale: string;
