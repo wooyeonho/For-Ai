@@ -19,7 +19,7 @@ const FALLBACK_PROVIDERS = [
   { key: "perplexity", label: "Perplexity (웹 검색)", icon: "🔍" },
   { key: "nvidia", label: "NVIDIA NIM", icon: "🟩" },
   { key: "gemini", label: "Gemini 2.0", icon: "✦" },
-  { key: "gpt", label: "OpenAI GPT-4o", icon: "◎" },
+  { key: "gpt", label: "OpenAI GPT-6 Luna", icon: "◎" },
   { key: "grok", label: "xAI Grok", icon: "⚡" },
   { key: "nvidia_llama_70b", label: "NVIDIA Llama 70B", icon: "▣" },
   { key: "nvidia_nemotron_70b", label: "NVIDIA Nemotron 70B", icon: "▣" },

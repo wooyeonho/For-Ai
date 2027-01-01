@@ -3,9 +3,9 @@ import {
   type AIProviderKey,
   AI_PROVIDERS,
   getAvailableProviders,
-  generateWithProvider,
+  generateWithAll,
   type AIGenerateResponse,
-  providerEstimatedCostPer1kTokensUsd,
+  PROVIDER_CALL_ORDER,
 } from "../../../../lib/ai-providers";
 import { buildConsensus, type ConsensusCandidate } from "../../../../lib/consensus";
 import { getAdminAuthContext, logAdminAuditEvent, missingSupabaseAdminEnv, requireAdmin, supabaseAdmin } from "@/lib/admin-api";
@@ -236,12 +236,12 @@ async function generateCandidateBatch(
   let consensusResults: ConsensusCandidate[] | null = null;
 
   const orderedProviders = [...providers].sort(
-    (a, b) => providerEstimatedCostPer1kTokensUsd(a) - providerEstimatedCostPer1kTokensUsd(b)
+    (a, b) => PROVIDER_CALL_ORDER.indexOf(a) - PROVIDER_CALL_ORDER.indexOf(b)
   );
 
   for (let index = 0; index < orderedProviders.length; index += 1) {
     const provider = orderedProviders[index];
-    const response = await generateWithProvider(provider, aiRequest);
+    const [response] = await generateWithAll([provider], aiRequest); // a timeout or a broken reply becomes an error result
     const { candidates, parseError } = parseCandidatesFromResponse(response, lang);
     providerResults[provider] = {
       generated: candidates.length,
@@ -274,7 +274,12 @@ async function generateCandidateBatch(
       );
       if (providerCandidates.length > 0) candidatesByProvider.set(provider, providerCandidates);
     }
-    consensusResults = buildConsensus(candidatesByProvider, Object.keys(providerResults).length);
+    // Keep every scoring model with the score, so rows scored by a replaced model can be told apart.
+    const panel = [...new Set(allCandidates.map((candidate) => String(candidate.generation_model)))];
+    consensusResults = buildConsensus(candidatesByProvider, Object.keys(providerResults).length).map((candidate) => ({
+      ...candidate,
+      generation_model: [candidate.generation_model, ...panel.filter((model) => model !== candidate.generation_model)].join(" + "),
+    }));
     allCandidates = consensusResults;
   }
 

@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildCandidateEmbeddingText, buildConsensus, getCandidateSimilarityDecision } from "../lib/consensus";
+import { consensusFromCurrentModels, generateWithAll } from "../lib/ai-providers";
 
 type Cand = { slug: string; title: string; category: string; [key: string]: unknown };
 const cand = (slug: string, title: string, category = "tax"): Cand => ({ slug, title, category });
@@ -97,4 +98,37 @@ test("embedding-only similarity is a possible duplicate signal, not an auto-merg
   const results = buildConsensus(map, 2);
 
   assert.equal(results.length, 2);
+});
+
+test("scores from replaced or unrecorded models are not treated as current", () => {
+  assert.equal(consensusFromCurrentModels("perplexity/sonar-pro + gpt/gpt-6-luna"), true);
+  for (const old of ["perplexity/sonar-pro + gpt/gpt-4o", "gpt/gpt-4o", "perplexity/sonar-pro", "", null, undefined, "a + b"]) {
+    assert.equal(consensusFromCurrentModels(old), false);
+  }
+});
+
+test("gpt sends the gpt-6 fields and the other OpenAI-compatible providers keep theirs", async (t) => {
+  const bodies: Record<string, unknown>[] = [];
+  const env = { ...process.env };
+  process.env.OPENAI_API_KEY = "test";
+  process.env.XAI_API_KEY = "test";
+  t.after(() => { process.env = env; });
+  t.mock.method(globalThis, "fetch", async (_url: unknown, init: RequestInit) => {
+    bodies.push(JSON.parse(String(init.body)));
+    return bodies.length > 2 ? new Response("{}", { status: 404 }) : Response.json({ choices: [{ message: { content: "ok" } }] });
+  });
+  const request = { systemPrompt: "s", userPrompt: "u", temperature: 0, maxOutputTokens: 800, adminContext: "admin" as const };
+  await generateWithAll(["gpt"], request);
+  await generateWithAll(["grok"], request);
+  assert.equal(bodies[0].model, "gpt-6-luna");
+  assert.equal(bodies[0].max_completion_tokens, 800);
+  assert.ok(!("temperature" in bodies[0]) && !("max_tokens" in bodies[0]));
+  assert.equal(bodies[1].max_tokens, 800);
+  assert.equal(bodies[1].temperature, 0);
+  const [gone] = await generateWithAll(["gpt"], request);
+  assert.match(gone.error ?? "", /HTTP 404/);
+  t.mock.method(globalThis, "fetch", async () => new Response("<html>", { status: 200 }));
+  const [broken] = await generateWithAll(["gpt"], request);
+  assert.ok(broken.error);
+  assert.equal(broken.content, "");
 });
